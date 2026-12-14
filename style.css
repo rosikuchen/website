@@ -493,19 +493,21 @@ label img {
 	height: 100vh;
 
 }
-.cern-img {
-	display: block;
-	width: auto;
-	height: auto;
-	max-width: min(100%, 420px);
-	max-height: 70vh;
-	margin: 1.5rem auto;
-	border-radius: 12px;
+.cern {
+	max-width: 1000px;
+	margin: 0 auto;
+	padding: 0 2rem;
+}
+
+.cern-title,
+.cern-subtitle {
+	text-align: left;
+	margin: 0 0 1rem 0;
 }
 
 .cern-text {
-	max-width: 700px;
-	margin: 0 auto;
+	max-width: none;
+	margin: 0;
 	line-height: 1.6;
 }
 
